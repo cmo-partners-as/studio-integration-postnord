@@ -1,0 +1,31 @@
+{
+  "own_agreement": false,
+  "reference": "ORDER-1001",
+  "contents": "Clothing",
+  "sender": {
+    "name": "Example Company AS",
+    "attention": "Webshop",
+    "address1": "Storgata 1",
+    "postal_code": "0155",
+    "city": "Oslo",
+    "country_code": "NO",
+    "email": "shipping@example.com",
+    "phone": "+4700000000"
+  },
+  "receiver": {
+    "name": "Kari Nordmann",
+    "address1": "Parkveien 2",
+    "postal_code": "5007",
+    "city": "Bergen",
+    "country_code": "NO",
+    "email": "kari@example.com",
+    "phone": "+4700000001"
+  },
+  "parcel": {
+    "quantity": 1,
+    "weight": 1200,
+    "length": 30,
+    "width": 25,
+    "height": 10
+  }
+}

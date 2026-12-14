@@ -1,0 +1,7 @@
+.env
+label-*.pdf
+node_modules
+__pycache__/
+.env.*
+!.env.example
+.DS_Store

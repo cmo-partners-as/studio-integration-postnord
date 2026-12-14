@@ -1,0 +1,16 @@
+{
+  "slug": "postnord",
+  "name": "PostNord service points and shipment booking",
+  "category": "shipping",
+  "summary": "Find the nearest PostNord service point by postcode and book a PostNord parcel with a label through Shipmondo. Node.js.",
+  "usedIn": [
+    "Badstueshop"
+  ],
+  "language": "Node.js",
+  "needs": [
+    "SHIPMONDO_API_USER",
+    "SHIPMONDO_API_KEY",
+    "POSTNORD_API_KEY"
+  ],
+  "deployable": false
+}
