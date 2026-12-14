@@ -62,4 +62,4 @@ This is a library and command line tool, not a web app, so it has no Deploy butt
 
 ## Credit
 
-Built by CMO Partners. **Used in:** Badstueshop.
+Built by CMO Partners. **Used in:** [Badstueshop](https://badstueshop.no/).
